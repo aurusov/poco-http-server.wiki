@@ -12,6 +12,7 @@ cmake ..
 - `Existing code location` = корню скаченных исходников
 - `Toolchain for Indexer Settings` = `Linux GCC`
 - `Finish`
-- `Project - Properties - C/C++ Build - Builder Settings - Build Directory` = `${workspace_loc:/poco-http-server/build}/`
-- `Project - Properties - C/C++ Build - Behavior - Enable parallel build` = `on`
+- `Project - Properties - C/C++ Build`
+ - `Builder Settings - Build Directory` = `${workspace_loc:/poco-http-server/build}/`
+ - `Behavior - Enable parallel build` = `on`
 - `Project - Build All`
