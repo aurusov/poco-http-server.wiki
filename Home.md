@@ -16,4 +16,6 @@ cmake ..
  - `Builder Settings - Build Directory` = `${workspace_loc:/poco-http-server/build}/`
  - `Behavior - Enable parallel build` = `on`
 - `Project - Build All`
-- `Run - Profile Configurations - poco-http-server Default - C/C++ Applications` = *путь к корню скаченных исходников*`/build/poco-http-server`
+- `Run - Profile Configurations - poco-http-server Default - Main`
+  - `C/C++ Applications` = *путь к корню скаченных исходников*`/build/poco-http-server`
+  - `Disable auto build` = `on`
