@@ -7,7 +7,7 @@ cd build
 cmake ..
 ```
 
-Работаем из [Eclipse IDE for C/C++ Developers](http://www.eclipse.org/downloads/packages/)
+Для [Eclipse IDE for C/C++ Developers](http://www.eclipse.org/downloads/packages/)
 - `File - Import - C/C++ - Existing Code as Makefile Project - Next`
 - `Existing code location` = корню скаченных исходников
 - `Finish`
