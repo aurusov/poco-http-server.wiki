@@ -9,10 +9,11 @@ cmake ..
 
 Для [Eclipse IDE for C/C++ Developers](http://www.eclipse.org/downloads/packages/)
 - `File - Import - C/C++ - Existing Code as Makefile Project - Next`
-- `Existing code location` = корню скаченных исходников
+- `Existing code location` = путь к корню скаченных исходников
 - `Toolchain for Indexer Settings` = `Linux GCC`
 - `Finish`
 - `Project - Properties - C/C++ Build`
  - `Builder Settings - Build Directory` = `${workspace_loc:/poco-http-server/build}/`
  - `Behavior - Enable parallel build` = `on`
 - `Project - Build All`
+- `Run - Profile Configurations - poco-http-server Default - C/C++ Applications` = путь к корню скаченных исходников/build/poco-http-server
