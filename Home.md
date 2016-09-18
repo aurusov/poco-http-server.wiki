@@ -8,6 +8,7 @@ cmake ..
 ```
 
 Для [Eclipse IDE for C/C++ Developers](http://www.eclipse.org/downloads/packages/) настраиваем один раз проект
+- `Window - Preferences - Workspace - Save automatically before build` = `on`
 - `File - Import - C/C++ - Existing Code as Makefile Project - Next`
 - `Existing code location` = *путь к корню скаченных исходников*
 - `Toolchain for Indexer Settings` = `Linux GCC`
